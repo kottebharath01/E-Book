@@ -53,8 +53,12 @@ img{
     align-items:center;
     text-decoration:none;
     color:#333;
-    font-size:16px;
+    font-size:14px;
     font-weight:400;
+}
+
+.topbar .links a:hover{
+  text-decoration: underline;
 }
 
 .country img{
@@ -92,7 +96,7 @@ header.main .wrap{
   gap: 24px;
 }
 .logo{
-    width: 260px;
+    width: 180px;
     height: auto;
     display: block;
 }
@@ -750,12 +754,24 @@ section{
 
 
 .cta-block {
+  position: relative;
   text-align: center;
   padding: 60px 40px;
   background: #ffffff;
   color: #000000;
   border-bottom: 1px solid #e4e0df;
 }
+
+.cta-block::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 6px;
+  right: 6px;
+  height: 1px;
+  background: #e4e0df;
+}
+
 .cta-block .bulb{
     display:flex;
     justify-content:center;
@@ -935,7 +951,7 @@ footer{
 
 
 .footer-payment{
-  border-top: 1px solid #e4e0df;
+  position: relative;
   padding: 18px 0;
   display: flex;
   align-items: center;
@@ -944,6 +960,17 @@ footer{
   font-size: 16px;
   color: #1d1d1d;
 }
+
+.footer-payment::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 6%;
+  right: 6%;
+  height: 1px;
+  background: #e4e0df;
+}
+
 .footer-payment .paylogos{
     display:flex;
     justify-content:center;
